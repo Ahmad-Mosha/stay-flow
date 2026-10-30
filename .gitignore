@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+coverage/
+
+# Local environment (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+
+# Private, never committed
+.private/
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Next.js
+.next/
+next-env.d.ts
+
+# Playwright
+e2e/.auth/
+e2e/playwright-report/
+e2e/test-results/
